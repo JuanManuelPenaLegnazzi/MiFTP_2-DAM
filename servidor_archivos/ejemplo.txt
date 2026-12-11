@@ -1,0 +1,2 @@
+Este es un archivo de ejemplo de MiniFTP.
+El cliente podrá descargarlo desde el servidor local.
